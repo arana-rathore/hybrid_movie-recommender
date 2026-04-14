@@ -1,0 +1,28 @@
+# pandas
+#  numpy 
+#  scikit-learn 
+#  scipy 
+#  matplotlib 
+#  seaborn 
+#  streamlit 
+#  beautifulsoup4 
+#  requests
+# Data Processing
+pandas
+numpy
+scipy
+scikit-learn
+
+# NLP (Crucial for your content-based logic)
+nltk
+
+# Visualization & Progress
+matplotlib
+seaborn
+tqdm
+
+# Web App & Images
+streamlit
+Pillow
+beautifulsoup4
+requests

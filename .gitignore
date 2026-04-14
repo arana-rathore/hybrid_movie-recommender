@@ -1,0 +1,14 @@
+
+images/
+.DS_Store
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+
+
+# 🚫 Large data
+data/
+*.csv
+*.pkl
